@@ -18,8 +18,8 @@
   },
   "dependencies": {
     "@vue/compiler-sfc": "^3.5.13",
-    "devextreme": "24.2.15",
-    "devextreme-vue": "24.2.15",
+    "devextreme": "24.2.16",
+    "devextreme-vue": "24.2.16",
     "vue": "^3.5.13"
   }
 }
